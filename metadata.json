@@ -1,0 +1,5 @@
+{
+  "name": "Global Lens 3D",
+  "description": "An immersive 3D globe explorer that provides real-time geographic, economic, and social insights using the Gemini API.",
+  "requestFramePermissions": []
+}
